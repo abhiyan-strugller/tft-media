@@ -1,1 +1,4 @@
 2026-12-03 10:27 media ok: 5 files sha256-verified
+SHEET_URL=https://raw.githubusercontent.com/abhiyan-strugller/tft-media/main/sheets/2026-12-04-c09c8e2129.csv
+SHA256=c09c8e2129696b2de20c1a97f7187f02180d7e3e74c5fdafe9d7418c8fc606ac
+ROWS=5
